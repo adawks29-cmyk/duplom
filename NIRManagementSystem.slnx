@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="NIRManagementSystem.BLL/NIRManagementSystem.BLL.csproj" Id="f0b1e5ff-efe4-42cd-b180-670e179354f2" />
+  <Project Path="NIRManagementSystem.Data/NIRManagementSystem.Data.csproj" Id="7d7e2f44-9290-4d7f-b347-7120a2ba0ee1" />
+  <Project Path="NIRManagementSystem.Models/NIRManagementSystem.Models.csproj" Id="342c4f8b-01de-4150-9307-6f90d5867f65" />
+  <Project Path="NIRManagementSystem/NIRManagementSystem.csproj" />
+</Solution>
